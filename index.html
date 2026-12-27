@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123c66">
+  <title>Olympic School Fee Search</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header>
+  <div class="brand">OLYMPIC ENGLISH HIGH SCHOOL</div>
+  <div class="sub">Student Fee Search</div>
+</header>
+<main>
+  <section id="loginPanel" class="panel">
+    <h2>Sign in</h2>
+    <p>Use the Supabase Auth email and password already created for your fee database.</p>
+    <label>Email<input id="email" type="email" autocomplete="username" placeholder="Your email"></label>
+    <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="Password"></label>
+    <button id="loginBtn">Sign in</button>
+    <p id="loginMsg" class="msg"></p>
+  </section>
+
+  <section id="appPanel" class="hidden">
+    <div class="toolbar">
+      <span id="signedInAs"></span>
+      <button id="refreshBtn" class="secondary">Refresh records</button>
+      <button id="logoutBtn" class="secondary">Sign out</button>
+    </div>
+    <section class="panel">
+      <h2>Find a student</h2>
+      <input id="searchBox" type="search" placeholder="Enter student ID or name" autocomplete="off">
+      <div id="searchResults"></div>
+      <p id="searchMsg" class="msg">Search by student ID or name.</p>
+    </section>
+    <section id="studentPanel" class="panel hidden"></section>
+  </section>
+  <p class="foot">Private school fee records. Keep your phone locked and do not share your sign-in.</p>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "Olympic School Fee Search",
+  "short_name": "Fee Search",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#123c66",
+  "icons": []
+}
