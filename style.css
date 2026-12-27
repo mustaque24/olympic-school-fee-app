@@ -1,1 +1,219 @@
 *{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#172536;font:16px system-ui,Arial,sans-serif}header{background:#123c66;color:#fff;padding:22px 18px;text-align:center}.brand{font-weight:800;letter-spacing:.4px}.sub{opacity:.9;margin-top:4px}main{max-width:760px;margin:18px auto;padding:0 14px}.panel{background:#fff;border:1px solid #dce4ed;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #102a4310}h2{margin:0 0 14px;font-size:20px}label{display:block;font-weight:600;margin:12px 0}input{display:block;width:100%;padding:13px;margin-top:6px;border:1px solid #b8c5d3;border-radius:9px;font-size:16px}button{border:0;border-radius:9px;background:#145b96;color:#fff;padding:12px 16px;font-weight:700;font-size:15px;cursor:pointer}.secondary{background:#e8eef5;color:#173b5b}.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}.toolbar span{flex:1;min-width:130px;font-size:13px;color:#526273}.msg{font-size:14px;color:#617184}.hidden{display:none!important}.student{padding:12px;border:1px solid #dce4ed;border-radius:10px;margin-top:10px;cursor:pointer}.student strong{display:block}.muted{color:#617184;font-size:13px}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.stat{background:#f2f6fa;border-radius:9px;padding:11px}.stat b{display:block;font-size:18px;margin-top:4px}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 7px;border-bottom:1px solid #e3e9ef;vertical-align:top}th{background:#f3f6fa}.foot{text-align:center;color:#738194;font-size:12px;padding:14px}.tag{display:inline-block;background:#e8f1f8;color:#174b75;padding:4px 8px;border-radius:20px;margin:3px 3px 3px 0;font-size:12px}@media(max-width:480px){.toolbar button{flex:1}.stats{grid-template-columns:1fr 1fr}}
+
+/* OLYMPIC ENGLISH HIGH SCHOOL - MODERN BLUE DESIGN */
+
+:root {
+  --navy: #123c66;
+  --blue: #1769aa;
+  --light-blue: #eaf3fc;
+  --page: #f3f7fc;
+  --text: #172b40;
+  --muted: #64758a;
+  --border: #dce6f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--page);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  background: linear-gradient(135deg, #123c66, #1769aa);
+  color: white;
+  padding: 28px 16px;
+  text-align: center;
+  box-shadow: 0 4px 14px #123c6625;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.sub {
+  font-size: 15px;
+  margin-top: 6px;
+  color: #e5f1ff;
+}
+
+main {
+  max-width: 850px;
+  margin: 24px auto;
+  padding: 0 15px;
+}
+
+.panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 23px;
+  margin: 18px 0;
+  box-shadow: 0 5px 18px #173b5b0c;
+}
+
+h2 {
+  color: var(--navy);
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+label {
+  color: var(--navy);
+}
+
+input {
+  padding: 16px;
+  border: 1px solid #c7d6e5;
+  border-radius: 12px;
+  background: #fbfdff;
+  font-size: 17px;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #1769aa20;
+}
+
+button {
+  background: var(--blue);
+  color: white;
+  border-radius: 11px;
+  padding: 13px 18px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: var(--navy);
+}
+
+.secondary {
+  background: var(--light-blue);
+  color: var(--navy);
+}
+
+.student {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 12px;
+  transition: border-color 0.2s ease;
+}
+
+.student:hover {
+  border-color: var(--blue);
+  background: #f7fbff;
+}
+
+.student strong {
+  color: var(--navy);
+  font-size: 17px;
+}
+
+.muted,
+.msg {
+  color: var(--muted);
+}
+
+.stats {
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.stat {
+  background: var(--light-blue);
+  border: 1px solid #dceafa;
+  border-radius: 14px;
+  padding: 17px;
+}
+
+.stat b {
+  color: var(--navy);
+  font-size: 23px;
+}
+
+.tablewrap {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+table {
+  min-width: 520px;
+  font-size: 14px;
+}
+
+th {
+  background: #eaf3fc;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+td, th {
+  padding: 13px 10px;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+.tag {
+  background: #e4f1ff;
+  color: #145b96;
+  border-radius: 20px;
+  padding: 6px 11px;
+  font-weight: 600;
+}
+
+.foot {
+  color: var(--muted);
+  padding: 22px 12px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 23px 12px;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  main {
+    margin: 14px auto;
+    padding: 0 12px;
+  }
+
+  .panel {
+    padding: 17px;
+    border-radius: 16px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat {
+    padding: 12px;
+  }
+
+  .stat b {
+    font-size: 19px;
+  }
+
+  .toolbar button {
+    flex: 1;
+  }
+}
