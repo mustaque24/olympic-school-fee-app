@@ -1,75 +1,70 @@
 
-/* ==================================================
+/* =========================================
    OLYMPIC ENGLISH HIGH SCHOOL
-   MODERN MOBILE SCHOOL ERP DESIGN
-   ================================================== */
+   FINAL BLUE & WHITE PROFESSIONAL ERP
+   ========================================= */
 
 :root {
-  --navy: #102d50;
+  --navy: #0b2d50;
   --blue: #1769aa;
-  --blue-light: #eaf3fc;
-  --page: #f3f6fa;
+  --royal: #2479c5;
+  --light: #eaf3fc;
+  --page: #f3f7fc;
   --white: #ffffff;
-  --text: #1d2b3a;
-  --muted: #718096;
-  --border: #e1e8f0;
-  --green: #168653;
-  --red: #c23b45;
-  --shadow: 0 5px 20px rgba(16,45,80,.07);
+  --text: #203247;
+  --muted: #78899b;
+  --border: #e1eaf3;
+  --green: #13845a;
+  --shadow: 0 6px 22px rgba(11,45,80,.07);
 }
 
 * {
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
-  padding: 0;
   background: var(--page);
   color: var(--text);
-  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   font-size: 14px;
   line-height: 1.55;
 }
 
-/* SCHOOL HEADER */
+.hidden {
+  display: none !important;
+}
+
+/* HEADER */
 
 header {
-  background: linear-gradient(135deg, #102d50, #1769aa);
+  background: linear-gradient(130deg, #092747, #1769aa);
   color: white;
-  padding: 23px 17px 25px;
-  box-shadow: 0 4px 15px rgba(16,45,80,.16);
+  padding: 27px 18px 42px;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 5px 18px rgba(11,45,80,.16);
 }
 
 .brand {
-  font-size: clamp(17px, 4.5vw, 23px);
-  font-weight: 800;
-  letter-spacing: .5px;
-  line-height: 1.35;
+  font-size: clamp(17px, 4vw, 23px);
+  font-weight: 850;
+  letter-spacing: .4px;
 }
 
 .sub {
-  margin-top: 5px;
+  margin-top: 6px;
+  color: #d7ebff;
   font-size: 13px;
-  color: #dcecff;
-  letter-spacing: .3px;
+  letter-spacing: .4px;
 }
 
-/* MAIN LAYOUT */
+/* MAIN */
 
 main {
   width: 100%;
   max-width: 850px;
-  margin: 18px auto;
-  padding: 0 14px;
-}
-
-.hidden {
-  display: none !important;
+  margin: -18px auto 0;
+  padding: 0 14px 25px;
 }
 
 /* PANELS */
@@ -77,114 +72,104 @@ main {
 .panel {
   background: var(--white);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: 17px;
   padding: 19px;
   margin-bottom: 16px;
   box-shadow: var(--shadow);
 }
 
 h2 {
+  margin: 0 0 14px;
   color: var(--navy);
   font-size: 19px;
-  font-weight: 750;
-  margin: 0 0 13px;
-  line-height: 1.4;
+  font-weight: 800;
 }
 
 h3 {
+  margin: 24px 0 13px;
+  padding-bottom: 10px;
   color: var(--navy);
   font-size: 16px;
-  font-weight: 750;
-  margin: 22px 0 12px;
+  font-weight: 800;
+  border-bottom: 2px solid var(--light);
 }
 
 p {
-  color: #536477;
-  margin: 9px 0 13px;
+  color: var(--muted);
 }
 
-/* LOGIN FORM */
+/* INPUTS */
 
 label {
   display: block;
-  margin: 15px 0;
+  margin: 14px 0;
   color: var(--navy);
-  font-weight: 650;
   font-size: 13px;
+  font-weight: 700;
 }
 
 input {
   display: block;
   width: 100%;
-  min-height: 47px;
+  min-height: 49px;
   margin-top: 7px;
   padding: 12px 14px;
-  background: #fbfdff;
-  border: 1px solid #d5dfeb;
-  border-radius: 10px;
+  border: 1px solid #d4e1ef;
+  border-radius: 11px;
+  background: #f9fbfe;
   color: var(--text);
   font-size: 15px;
   outline: none;
-  transition: border-color .2s, box-shadow .2s;
 }
 
 input:focus {
   border-color: var(--blue);
+  background: white;
   box-shadow: 0 0 0 3px rgba(23,105,170,.12);
-}
-
-input::placeholder {
-  color: #9aa8b7;
 }
 
 /* BUTTONS */
 
 button {
-  min-height: 45px;
+  min-height: 44px;
   padding: 11px 17px;
-  border: none;
+  border: 0;
   border-radius: 10px;
   background: var(--blue);
   color: white;
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 13px;
+  font-weight: 750;
   cursor: pointer;
-  transition: opacity .2s, transform .2s;
-}
-
-button:active {
-  transform: scale(.98);
 }
 
 button:disabled {
   opacity: .55;
-  cursor: wait;
 }
 
 #loginBtn {
   width: 100%;
   margin-top: 8px;
-  background: linear-gradient(135deg, #1769aa, #12558e);
+  background: linear-gradient(120deg, #1769aa, #0b477d);
 }
 
 .secondary {
-  background: #eaf2fa;
+  background: #eaf3fc;
   color: var(--navy);
-  border: 1px solid #d8e5f2;
+  border: 1px solid #d9e7f5;
 }
 
 /* TOOLBAR */
 
 .toolbar {
   display: flex;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 15px;
+  align-items: center;
+  gap: 9px;
   padding: 12px;
+  margin-bottom: 15px;
   background: white;
   border: 1px solid var(--border);
-  border-radius: 13px;
+  border-radius: 14px;
   box-shadow: var(--shadow);
 }
 
@@ -192,60 +177,55 @@ button:disabled {
   flex: 1 1 100%;
   color: var(--navy);
   font-size: 12px;
-  font-weight: 650;
+  font-weight: 700;
   overflow-wrap: anywhere;
 }
 
 .toolbar button {
   flex: 1;
-  font-size: 12px;
-  padding: 10px 9px;
 }
 
 /* SEARCH */
 
-#searchBox {
-  min-height: 50px;
-  border: 1.5px solid #cbd9e8;
-  background: #fbfdff;
-  font-size: 15px;
-  border-radius: 11px;
+#appPanel > .panel:first-of-type {
+  border-top: 4px solid var(--blue);
 }
 
-#searchBox:focus {
-  border-color: var(--blue);
+#searchBox {
+  min-height: 52px;
+  border-radius: 12px;
+  background: #f8fbff;
 }
 
 .msg {
-  font-size: 12px;
+  margin: 12px 0 0;
   color: var(--muted);
-  margin: 12px 0 3px;
+  font-size: 12px;
 }
 
-/* STUDENT SEARCH RESULTS */
+/* STUDENT RESULTS */
 
 .student {
-  display: block;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px;
   margin-top: 10px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--blue);
+  border-radius: 12px;
+  background: white;
   cursor: pointer;
-  transition: background .2s, border-color .2s;
+  box-shadow: 0 3px 10px rgba(11,45,80,.04);
 }
 
 .student:active {
-  background: var(--blue-light);
-  border-color: var(--blue);
+  background: var(--light);
 }
 
 .student strong {
   display: block;
+  margin-bottom: 5px;
   color: var(--navy);
   font-size: 15px;
-  font-weight: 750;
-  margin-bottom: 5px;
+  font-weight: 800;
 }
 
 .muted {
@@ -255,15 +235,20 @@ button:disabled {
   overflow-wrap: anywhere;
 }
 
-/* STUDENT DETAILS */
+/* STUDENT PROFILE */
 
 #studentPanel > h2 {
+  padding: 18px;
+  margin: -2px -2px 10px;
+  border-radius: 13px;
+  background: linear-gradient(120deg, #0b2d50, #2479c5);
+  color: white;
   font-size: 21px;
-  margin-bottom: 6px;
 }
 
 #studentPanel > .muted {
-  padding-bottom: 14px;
+  padding: 10px 2px;
+  line-height: 1.8;
   border-bottom: 1px solid var(--border);
 }
 
@@ -273,135 +258,130 @@ button:disabled {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 11px;
-  margin-top: 17px;
+  margin: 17px 0;
 }
 
 .stat {
   min-width: 0;
-  padding: 14px;
-  background: linear-gradient(145deg, #edf5fd, #f8fbff);
-  border: 1px solid #dceafa;
-  border-radius: 12px;
+  padding: 15px 13px;
+  border: 1px solid #d8e8f8;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #e7f2fd, #f8fbff);
+}
+
+.stat:nth-child(2) {
+  background: linear-gradient(145deg, #eaf6f3, #f8fcfa);
+  border-color: #d7eee6;
 }
 
 .stat .muted {
   margin-bottom: 7px;
-  color: #637b94;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 650;
 }
 
 .stat b {
   display: block;
-  color: var(--navy);
-  font-size: 18px;
-  font-weight: 800;
+  color: var(--blue);
+  font-size: 19px;
+  font-weight: 850;
   overflow-wrap: anywhere;
 }
 
-/* PAYMENT HISTORY TABLE */
+.stat:nth-child(2) b {
+  color: var(--green);
+}
+
+/* PAYMENT HISTORY */
 
 .tablewrap {
   width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  margin-top: 10px;
+  border-radius: 13px;
 }
 
 table {
   width: 100%;
-  min-width: 550px;
+  min-width: 560px;
   border-collapse: separate;
   border-spacing: 0;
+  background: white;
   font-size: 12px;
-  text-align: left;
 }
 
 thead th {
-  position: sticky;
-  top: 0;
-  background: #eaf2fb;
+  padding: 14px 11px;
+  background: #e8f2fc;
   color: var(--navy);
-  font-weight: 750;
+  font-weight: 800;
+  text-align: left;
   white-space: nowrap;
-  padding: 13px 11px;
-  border-bottom: 1px solid #d8e5f2;
+  border-bottom: 1px solid #d7e5f3;
 }
 
 tbody td {
   padding: 13px 11px;
-  color: #34465a;
-  border-bottom: 1px solid #edf0f4;
-  white-space: nowrap;
+  color: #34485d;
+  border-bottom: 1px solid #edf1f6;
   vertical-align: middle;
 }
 
 tbody tr:nth-child(even) {
-  background: #f8fafd;
+  background: #f8fbfe;
 }
 
 tbody tr:last-child td {
   border-bottom: none;
 }
 
-/* MONTH TAGS */
-
 .tag {
   display: inline-block;
-  padding: 4px 8px;
   margin: 2px;
-  border-radius: 6px;
-  background: #e7f1fc;
-  color: #145b96;
-  font-size: 11px;
-  font-weight: 650;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: #e5f1ff;
+  color: #155b96;
+  font-size: 10px;
+  font-weight: 750;
   white-space: nowrap;
 }
 
 /* FOOTER */
 
 .foot {
-  margin: 24px 0 12px;
-  padding: 14px;
-  color: #8190a0;
+  margin: 22px 0 8px;
+  padding: 14px 10px;
+  color: #8493a4;
   font-size: 11px;
   text-align: center;
-  line-height: 1.6;
 }
 
-/* MOBILE OPTIMISATION */
+/* MOBILE VIEW */
 
 @media (max-width: 600px) {
 
   header {
-    padding: 20px 15px 22px;
+    padding: 23px 15px 39px;
   }
 
   main {
-    margin: 12px auto;
-    padding: 0 11px;
+    padding: 0 11px 22px;
   }
 
   .panel {
     padding: 15px;
-    border-radius: 14px;
-    margin-bottom: 13px;
-  }
-
-  h2 {
-    font-size: 18px;
+    border-radius: 15px;
   }
 
   .toolbar {
+    gap: 7px;
     padding: 10px;
-    gap: 8px;
   }
 
   .toolbar button {
-    min-height: 43px;
+    min-width: 0;
+    padding: 10px 6px;
     font-size: 11px;
   }
 
@@ -410,28 +390,107 @@ tbody tr:last-child td {
   }
 
   .stat {
-    padding: 12px 10px;
+    padding: 13px 10px;
   }
 
   .stat b {
     font-size: 16px;
   }
 
+  /* PAYMENT ROWS BECOME MOBILE CARDS */
+
+  .tablewrap {
+    overflow: visible;
+  }
+
   table {
-    font-size: 11px;
+    min-width: 0;
+    border-spacing: 0 10px;
   }
 
-  thead th,
+  thead {
+    display: none;
+  }
+
+  tbody tr {
+    display: block;
+    padding: 10px 13px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(11,45,80,.045);
+  }
+
+  tbody tr:nth-child(even) {
+    background: white;
+  }
+
   tbody td {
-    padding: 11px 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf1f6;
+    text-align: right;
+    white-space: normal;
   }
 
+  tbody td:last-child {
+    border-bottom: 0;
+  }
+
+  tbody td:before {
+    flex: 0 0 auto;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 800;
+    text-align: left;
+  }
+
+  tbody td:nth-child(1):before {
+    content: "DATE";
+  }
+
+  tbody td:nth-child(2):before {
+    content: "RECEIPT";
+  }
+
+  tbody td:nth-child(3):before {
+    content: "AMOUNT PAID";
+  }
+
+  tbody td:nth-child(4):before {
+    content: "BALANCE";
+  }
+
+  tbody td:nth-child(5):before {
+    content: "MONTHS";
+  }
+
+  tbody td:nth-child(3) {
+    color: var(--green);
+    font-weight: 800;
+  }
+
+  tbody td:nth-child(4) {
+    color: var(--navy);
+    font-weight: 750;
+  }
 }
 
-/* VERY SMALL PHONES */
+/* DESKTOP TABLE */
+
+@media (min-width: 601px) {
+  main {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* SMALL PHONES */
 
 @media (max-width: 360px) {
-
   .brand {
     font-size: 16px;
   }
@@ -444,13 +503,8 @@ tbody tr:last-child td {
     font-size: 14px;
   }
 
-  .toolbar {
-    gap: 6px;
-  }
-
   .toolbar button {
-    padding: 9px 6px;
     font-size: 10px;
+    padding: 9px 5px;
   }
-
 }
